@@ -1,4 +1,4 @@
-# @guanxing/plugin-elizaos
+# @guanxing1/plugin-elizaos
 
 ElizaOS plugin for **观星 GuanXing** — Chinese metaphysics AI tools.
 
@@ -22,9 +22,9 @@ Give any Eliza-powered AI agent the ability to perform BaZi (八字) analysis, T
 ## Installation
 
 ```bash
-bun add @guanxing/plugin-elizaos
+bun add @guanxing1/plugin-elizaos
 # or
-npm install @guanxing/plugin-elizaos
+npm install @guanxing1/plugin-elizaos
 ```
 
 ## Configuration
@@ -38,7 +38,7 @@ Sign up at [heartai.zeabur.app](https://heartai.zeabur.app) and create a develop
 ```json
 {
   "name": "MyAgent",
-  "plugins": ["@guanxing/plugin-elizaos"],
+  "plugins": ["@guanxing1/plugin-elizaos"],
   "settings": {
     "secrets": {
       "GUANXING_API_KEY": "gx_sk_your_key_here"

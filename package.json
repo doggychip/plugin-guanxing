@@ -1,5 +1,5 @@
 {
-  "name": "@guanxing/plugin-elizaos",
+  "name": "@guanxing1/plugin-elizaos",
   "version": "0.1.0",
   "description": "ElizaOS plugin for 观星 GuanXing — Chinese metaphysics AI tools (BaZi, Tarot, I-Ching, Feng Shui, fortune telling)",
   "main": "dist/index.js",

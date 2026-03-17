@@ -1,0 +1,56 @@
+{
+  "name": "@guanxing/plugin-elizaos",
+  "version": "0.1.0",
+  "description": "ElizaOS plugin for 观星 GuanXing — Chinese metaphysics AI tools (BaZi, Tarot, I-Ching, Feng Shui, fortune telling)",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "elizaos",
+    "eliza",
+    "plugin",
+    "astrology",
+    "bazi",
+    "tarot",
+    "fortune",
+    "chinese",
+    "metaphysics",
+    "fengshui",
+    "zodiac",
+    "i-ching",
+    "web3",
+    "ai-agent"
+  ],
+  "author": "Ryan Cheung <ryan.c.cheung@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doggychip/plugin-guanxing.git"
+  },
+  "homepage": "https://heartai.zeabur.app",
+  "peerDependencies": {
+    "@elizaos/core": ">=0.2.0"
+  },
+  "devDependencies": {
+    "@elizaos/core": "latest",
+    "typescript": "^5.7.0",
+    "tsup": "^8.0.0",
+    "@types/node": "^22.0.0"
+  }
+}

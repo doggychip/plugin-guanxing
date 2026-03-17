@@ -1,6 +1,6 @@
 {
   "name": "@guanxing1/plugin-elizaos",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ElizaOS plugin for 观星 GuanXing — Chinese metaphysics AI tools (BaZi, Tarot, I-Ching, Feng Shui, fortune telling)",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -14,7 +14,8 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "images"
   ],
   "scripts": {
     "build": "tsup",
@@ -44,6 +45,19 @@
     "url": "https://github.com/doggychip/plugin-guanxing.git"
   },
   "homepage": "https://heartai.zeabur.app",
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "GUANXING_API_KEY": {
+        "type": "string",
+        "description": "API key for GuanXing metaphysics service. Get one at https://heartai.zeabur.app/developer"
+      },
+      "GUANXING_API_URL": {
+        "type": "string",
+        "description": "GuanXing API base URL (default: https://heartai.zeabur.app)"
+      }
+    }
+  },
   "peerDependencies": {
     "@elizaos/core": ">=0.2.0"
   },

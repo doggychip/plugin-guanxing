@@ -1,30 +1,29 @@
 # @guanxing1/plugin-elizaos
 
+<div align="center">
+  <img src="images/logo.jpg" alt="GuanXing Logo" width="200" />
+</div>
+
 ElizaOS plugin for **观星 GuanXing** — Chinese metaphysics AI tools.
 
 Give any Eliza-powered AI agent the ability to perform BaZi (八字) analysis, Tarot readings, I-Ching divination, Feng Shui assessments, dream interpretation, and more.
 
-## Actions
-
-| Action | Description |
-|--------|-------------|
-| `BAZI_ANALYSIS` | Chinese Four Pillars of Destiny (八字命理) — birth chart analysis |
-| `DAILY_FORTUNE` | Daily fortune forecast by zodiac sign (每日运势) |
-| `QIUQIAN` | Temple fortune stick divination (求签问卦) — Guanyin or Guandi |
-| `TAROT_READING` | Tarot card reading (塔罗占卜) — single, three-card, or Celtic Cross |
-| `DREAM_INTERPRET` | Dream interpretation (周公解梦) with psychology insights |
-| `ALMANAC_LOOKUP` | Chinese almanac / Huang Li (黄历) — auspicious dates & activities |
-| `FENGSHUI_ASSESSMENT` | Feng Shui analysis (风水评估) for home, office, or shop |
-| `NAME_SCORE` | Chinese name numerology scoring (姓名打分) |
-| `COMPATIBILITY_CHECK` | Zodiac/birth date compatibility (缘分配对) |
-| `ZODIAC_READING` | Zodiac sign deep analysis (星座解读) |
+Powered by [GuanXing / HeartAI](https://heartai.zeabur.app).
 
 ## Installation
 
+Install via the ElizaOS plugin registry:
+
 ```bash
-bun add @guanxing1/plugin-elizaos
-# or
+elizaos plugins add @guanxing1/plugin-elizaos
+```
+
+Or install directly with your package manager:
+
+```bash
 npm install @guanxing1/plugin-elizaos
+# or
+bun add @guanxing1/plugin-elizaos
 ```
 
 ## Configuration
@@ -33,7 +32,21 @@ npm install @guanxing1/plugin-elizaos
 
 Sign up at [heartai.zeabur.app](https://heartai.zeabur.app) and create a developer API key.
 
-### 2. Add to your character
+### 2. Environment Variables
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `GUANXING_API_KEY` | Yes | Your GuanXing API key. Get one at [heartai.zeabur.app/developer](https://heartai.zeabur.app/developer) |
+| `GUANXING_API_URL` | No | API base URL (default: `https://heartai.zeabur.app`) |
+
+Set them in your `.env` file:
+
+```bash
+GUANXING_API_KEY=gx_sk_your_key_here
+# GUANXING_API_URL=https://heartai.zeabur.app  # optional
+```
+
+### 3. Add to Your Agent Character
 
 ```json
 {
@@ -47,11 +60,22 @@ Sign up at [heartai.zeabur.app](https://heartai.zeabur.app) and create a develop
 }
 ```
 
-Or set the environment variable:
+## Actions
 
-```bash
-GUANXING_API_KEY=gx_sk_your_key_here
-```
+This plugin provides **10 actions** for Chinese metaphysics and fortune-telling:
+
+| Action | Description |
+|--------|-------------|
+| `BAZI_ANALYSIS` | Chinese Four Pillars of Destiny (八字命理) — birth chart analysis |
+| `DAILY_FORTUNE` | Daily fortune forecast by zodiac sign (每日运势) |
+| `QIUQIAN` | Temple fortune stick divination (求签问卦) — Guanyin or Guandi |
+| `TAROT_READING` | Tarot card reading (塔罗占卜) — single, three-card, or Celtic Cross |
+| `DREAM_INTERPRET` | Dream interpretation (周公解梦) with psychology insights |
+| `ALMANAC_LOOKUP` | Chinese almanac / Huang Li (黄历) — auspicious dates & activities |
+| `FENGSHUI_ASSESSMENT` | Feng Shui analysis (风水评估) for home, office, or shop |
+| `NAME_SCORE` | Chinese name numerology scoring (姓名打分) |
+| `COMPATIBILITY_CHECK` | Zodiac/birth date compatibility (缘分配对) |
+| `ZODIAC_READING` | Zodiac sign deep analysis (星座解读) |
 
 ## Example Conversations
 
@@ -146,6 +170,10 @@ Agent: ⭐ 天蝎座 Zodiac Reading — personality
        ...
 ```
 
+## Screenshots
+
+See the `images/` folder for logo and banner assets.
+
 ## Development
 
 ```bash
@@ -157,6 +185,9 @@ bun run build
 
 # Watch mode
 bun run dev
+
+# Type check
+bun run typecheck
 ```
 
 ## API
